@@ -1,0 +1,12 @@
+com\imc\rest\HistorialRestServlet.class
+com\imc\dao\UsuarioDAO.class
+com\imc\controller\LoginServlet.class
+com\imc\resources\JavaEE8Resource.class
+com\imc\service\IMCService.class
+com\imc\util\prueba.class
+com\imc\controller\RegistroServlet.class
+com\imc\dao\MedicionIMCDAO.class
+com\imc\model\Usuario.class
+com\imc\model\MedicionIMC.class
+com\imc\controller\IMCServlet.class
+com\imc\util\ConexionDB.class
